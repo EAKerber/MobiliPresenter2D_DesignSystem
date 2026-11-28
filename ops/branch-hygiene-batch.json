@@ -1,31 +1,31 @@
 {
   "schemaVersion": "BranchHygieneBatch 0.1",
   "repository": "EAKerber/MobiliPresenter2D_DesignSystem",
-  "wave": "DS-HYG-2026-11-28-W1",
-  "purpose": "User-authorized retirement of three exact squash-preserved heads; current audit, dependency/ruleset/ancestry/lease/readback gates remain mandatory.",
+  "wave": "DS-HYG-2026-11-28-W2",
+  "purpose": "User-authorized retirement of remaining three exact squash-preserved heads; W1 apply run 46187677251 receipt 15280945009 PASS/readback, all three W1 refs absent. Fresh gates required.",
   "branches": [
     {
-      "branch": "codex/handover-live-reconciliation-20261124",
-      "sha": "b8a7fb23cec03f1425e268762a292ec92797de48",
+      "branch": "codex/v09-refresh-current-handover-20261126",
+      "sha": "6277e860075ca2f2e55dbd20c09ee58fe28ad5ab",
       "squashMerge": {
-        "pullRequest": 137,
-        "mergeCommit": "9261c5782c5987bc91d70f87dde3f8a4779c004d"
+        "pullRequest": 142,
+        "mergeCommit": "8686df1cf13f84f18f755cb7de2067fda4f7c66d"
       }
     },
     {
-      "branch": "codex/v09-current-readback-after-137-20261126",
-      "sha": "c8fb37a889cbf9ddd97b9d2eb6e859fc2cd0c474",
+      "branch": "codex/v09-ds-handover-current-20261126",
+      "sha": "153d8007497c590cb36fa700822ce0ee6609ae9e",
       "squashMerge": {
-        "pullRequest": 138,
-        "mergeCommit": "2f898c59dc4554d1ea2fea21c05711e70405c5f8"
+        "pullRequest": 143,
+        "mergeCommit": "a405dff0b77ec3780cd8bcfb313dbad76e9be461"
       }
     },
     {
-      "branch": "codex/v09-current-readback-loc006-20261126",
-      "sha": "495c1e94f6a16fdd36d3a175b7e6b3b81387a36f",
+      "branch": "codex/historical-authority-label-20261128",
+      "sha": "4e1fc231a3b38c3fbed59e00e5bc39e1188af077",
       "squashMerge": {
-        "pullRequest": 140,
-        "mergeCommit": "026c6c4f4d9a6d29102a241862afdb50c35de147"
+        "pullRequest": 144,
+        "mergeCommit": "a668637e15f3eefd0bf26122aa725f4fc7f36b93"
       }
     }
   ]
