@@ -1,3 +1,5 @@
+> **Historical snapshot — October 2026.** Retained for provenance; its status and instructions are not current. Use [HANDOVER_CURRENT.md](HANDOVER_CURRENT.md) and re-read live sources.
+
 # HANDOVER ATUAL — MobiliPresenter2D + Design System
 
 > **VIS-002C × P-TOKEN-02B v0.2 — RECONCILIAÇÃO TÉCNICA PASS (23/10):**
