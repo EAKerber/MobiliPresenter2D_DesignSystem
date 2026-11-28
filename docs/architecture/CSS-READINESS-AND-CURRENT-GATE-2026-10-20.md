@@ -1,3 +1,5 @@
+> **Historical snapshot — 2026-10-20.** This gate describes that checkpoint, not current authorization or status. Use [HANDOVER_CURRENT.md](../HANDOVER_CURRENT.md) and current evidence.
+
 # Gate atual — prontidão das folhas CSS e fechamento P4-NAV / preparação G2
 
 **Revisão:** 2026-10-20. **Estado:** documentação e decisão de próximo incremento. **Não é aprovação de CSS para refatoração em lote ou publicação do piloto.**  
