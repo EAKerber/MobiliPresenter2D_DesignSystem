@@ -8,6 +8,12 @@ A estrutura desejada é `main` como **única branch permanente do Design System*
 
 Autoridade das informações: `decisions.json` para decisões; `dist/*.manifest.json` para tokens exportados e escopo; `docs/APPROVALS_D01_D04_2026-10-26.md` para decisões D01–D04; `docs/HANDOVER_SELECTIVE_EXTRACTION_2026-10-26.md` para evidências seletivas da PR #51. Snapshot e evidência histórica não substituem uma aprovação atual. A página `index.html` ainda duplica decisões manualmente e **não é** fonte primária.
 
+## Limpeza pós-merge vNext (proposta de adoção)
+
+A autorização de 28/11/2026 permite portar a limpeza exata pós-merge já validada no Produto. A ativação deste workflow depende dos testes e revisão da PR. Para PRs normais, a rotina aceita apenas PR merged do mesmo repositório para main, head ainda idêntico ao evento, ancestralidade ou squash de árvore integralmente idêntica, ausência de PR aberta/proteção/dependência, inventário estável, reserva e marcadores anti-replay, lease e readback. A fila de mutações é compartilhada com o executor de lotes. PRs que alteram o manifesto de lote permanecem fora desta limpeza automática para não disputar o executor nem retirar a branch operacional destinada a reutilização. Disposições terminais explícitas permanecem no fluxo de lote e arquivo protegido.
+
+O ruleset histórico de tags `ds-history/2026-10-27/*` permanece intacto. O pós-merge aceita apenas esse ruleset conhecido e disjunto do namespace de consumo e de heads; qualquer regra desconhecida ou mudança de escopo bloqueia. A proteção de arquivos históricos e o protocolo dos lotes existentes continuam vigentes. Nenhuma autorização histórica é reutilizada. Esta versão não incorpora ainda a prova de delta da PR #592 do Produto, que exige validação separada. Não executar código do head da PR.
+
 ## Ferramenta ativa
 
 | Caminho | Responsabilidade |
