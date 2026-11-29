@@ -11,7 +11,7 @@ import os
 import subprocess
 from pathlib import Path
 
-from branch_hygiene_observe import observe, api_get
+from branch_hygiene_observe import observe, api_get, paginate
 from branch_hygiene_plan import build_plan, load_json, select_bounded_batch
 from branch_hygiene_archive import verify_protected_archive
 
@@ -29,6 +29,56 @@ def remote_refs() -> dict[str, str]:
         result[ref.removeprefix("refs/heads/")] = sha
     return result
 
+
+
+def verify_no_workflow_dependency(branch: str,
+                                  workflow_dir: Path = Path(".github/workflows")) -> None:
+    for pattern in ("*.yml", "*.yaml"):
+        for item in workflow_dir.glob(pattern):
+            if branch in item.read_text(encoding="utf-8"):
+                raise RuntimeError("ACTIVE_WORKFLOW_REF:" + branch + ":" + str(item))
+
+
+def verify_control_workflow_dependencies(branch: str, inventory: dict[str, str]) -> None:
+    sha = inventory.get("main")
+    if not sha:
+        raise RuntimeError("CONTROL_REF_MISSING:main")
+    proc = subprocess.run(
+        ["git", "grep", "-F", "-l", "-e", branch, sha, "--",
+         ":(glob).github/workflows/*.yml", ":(glob).github/workflows/*.yaml"],
+        text=True, capture_output=True, check=False,
+    )
+    if proc.returncode == 0:
+        raise RuntimeError("ACTIVE_CONTROL_WORKFLOW_REF:" + branch + ":main")
+    if proc.returncode != 1:
+        raise RuntimeError("CONTROL_WORKFLOW_SCAN_FAILED:main")
+
+
+def verify_no_rulesets(repository: str, token: str) -> None:
+    """Reject all unknown rules; the exact DS historical tag-only rule is disjoint."""
+    rules = paginate(repository, "rulesets?includes_parents=true", token)
+    if (repository != "EAKerber/MobiliPresenter2D_DesignSystem" or len(rules) != 1
+            or rules[0].get("id") != 25953910):
+        raise RuntimeError("RULESETS_REQUIRE_REVIEW")
+    rule = api_get(repository, "rulesets/25953910", token)
+    if (rule.get("id") != 25953910 or rule.get("target") != "tag"
+            or rule.get("source") != repository or rule.get("enforcement") != "active"
+            or rule.get("conditions", {}).get("ref_name") !=
+                {"exclude": [], "include": ["refs/tags/ds-history/2026-10-27/*"]}
+            or not {"update", "deletion"}.issubset({r.get("type") for r in rule.get("rules", [])})):
+        raise RuntimeError("RULESETS_REQUIRE_REVIEW")
+
+
+def delete_exact_ref(branch: str, sha: str, inventory: dict[str, str]) -> dict[str, str]:
+    """Shared leased deletion primitive; caller independently proves eligibility."""
+    if branch in {"main", "development"} or inventory.get(branch) != sha or remote_refs() != inventory:
+        raise RuntimeError("REF_DRIFT_BEFORE_DELETE:" + branch)
+    subprocess.run(["git", "push", f"--force-with-lease=refs/heads/{branch}:{sha}",
+                    "origin", f":refs/heads/{branch}"], check=True)
+    expected = {name: value for name, value in inventory.items() if name != branch}
+    if remote_refs() != expected:
+        raise RuntimeError("REF_READBACK_FAILED:" + branch)
+    return expected
 
 
 def verify_squash_merge(repository: str, token: str, entry: dict,
@@ -197,13 +247,7 @@ def apply(plan_path: Path, dispositions_path: Path, expected_plan: str,
         verify_squash_merge(repository, token, entry, fresh_plan["controlSha"])
         verify_protected_archive(repository, token, entry)
 
-        subprocess.run([
-            "git", "push", f"--force-with-lease=refs/heads/{branch}:{sha}",
-            "origin", f":refs/heads/{branch}"
-        ], check=True)
-        expected_inventory.pop(branch)
-        if remote_refs() != expected_inventory:
-            raise RuntimeError("REF_READBACK_FAILED:" + branch)
+        expected_inventory = delete_exact_ref(branch, sha, expected_inventory)
         # Retention evidence must outlive deletion; verify again post-apply.
         verify_protected_archive(repository, token, entry)
         receipt["deleted"].append({"branch": branch, "sha": sha})
