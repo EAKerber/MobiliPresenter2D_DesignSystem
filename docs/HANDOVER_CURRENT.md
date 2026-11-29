@@ -1,6 +1,29 @@
-# Current operational handover — v0.9 plan execution
+# Current operational entry point — v0.9 plan execution
 
-**Live readback:** 2026-11-26 18:37 UTC. Point-in-time snapshot; resolve exact refs, open PRs, checks, and deployments before dependent actions.
+This entry point is durable guidance, **not a live inventory**. Resolve moving references before dependent actions. Historical handovers are evidence of earlier observations, not current instructions or mutation grants.
+
+## Resolve the current authorities
+
+| Question | Source of authority |
+|---|---|
+| Intended architecture, dependencies and DoD | [Plano Diretor v0.9](architecture/MOBILIPRESENTER2D_PLANO_DIRETOR_CONSOLIDADO_v0.9.md) and its homologated decisions/emendas |
+| Design decisions and published tokens | [decisions.json](../decisions.json), applicable export manifests and their exact source pins |
+| 125-ID execution knowledge | [Product register on development](https://github.com/EAKerber/MobiliPresenter2D/blob/development/docs/architecture/plan-v0.9-execution-register.json); read the actual current ref and do not interpret the editorial planState as implementation |
+| Actual product behavior | Exact source, consumers and contract tests from [main](https://github.com/EAKerber/MobiliPresenter2D/tree/main) and [development](https://github.com/EAKerber/MobiliPresenter2D/tree/development); exact-head Actions and deploy evidence |
+| Operational context and candidates | [M2D Operations on Product development](https://github.com/EAKerber/MobiliPresenter2D/tree/development/tools/m2d_ops), using fresh authorized local refs; supplement with live PR/CI/deploy readback |
+| Design System hygiene | [BRANCH_HYGIENE_OPERATIONS.md](BRANCH_HYGIENE_OPERATIONS.md), current main workflows, exact authorized manifests and receipts; check [live PRs](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/pulls) and [branches](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/branches) |
+
+Product main is the stable publication line; development is its integration buffer. Promote coherent validated families, not a whole-tree merge. Design System main remains its permanent authority; a working branch is not a second authority. Compare implementation and consumers separately from ancestry; do not infer publication, complete DoD or deletion authorization from a successful merge.
+
+## Material reconciliation checkpoint — 2026-11-29 (historical observation)
+
+- Product [#605](https://github.com/EAKerber/MobiliPresenter2D/pull/605) and [#606](https://github.com/EAKerber/MobiliPresenter2D/pull/606) selectively integrated the public header/static-page catalog consumers into main. Exact-head CI and preview status succeeded; production on #606 was not read back. LOC-004 is not closed. The catalog and compiler already exist in both destinations, with matching static placeholder sets; LOC-003 must not be treated as absent.
+- The semantic NAV-005/LOC reconciliation is tracked in [Product #607](https://github.com/EAKerber/MobiliPresenter2D/pull/607). The proposed change preserves main's visible theme label in the narrow two-row public header, development's intro fade click-through correction and complementary source/browser tests; resolve the PR and its current gates rather than treating this checkpoint as integrated.
+- DS [#145](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/pull/145) and [#146](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/pull/146) are previous retirement waves; **do not replay**. [#147](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/pull/147) is the independent post-merge hygiene adaptation. Determine activation from its current merge state, inspect the workflow on main, and obtain real operational receipts before calling adoption complete. Product #592's disjoint-delta proof is a separate candidate, not automatically part of the DS implementation.
+
+## Prior handover snapshot — 2026-11-26 18:37 UTC (historical)
+
+**Historical readback:** 2026-11-26 18:37 UTC. Point-in-time snapshot; resolve exact refs, open PRs, checks, and deployments before dependent actions.
 
 | Repository | Ref | SHA |
 |---|---|---|

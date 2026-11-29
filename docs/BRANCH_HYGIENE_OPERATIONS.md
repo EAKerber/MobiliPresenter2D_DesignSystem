@@ -32,7 +32,7 @@ O ruleset histórico de tags `ds-history/2026-10-27/*` permanece intacto. O pós
 2. Criar branch operacional a partir do SHA observado de `main` **ou reutilizar uma branch operacional cujas PRs anteriores estejam fechadas/merged, sem PR ativa e com divergência reduzida ao novo manifesto**. A reutilização reduz branches temporárias: conferir `compare main...head` antes de cada nova PR e exigir só o manifesto atualizado, sem reaproveitar lotes consumidos. Descrever refs/SHAs/PRs/árvores e riscos no PR em **draft**. Manter 1–3 refs por lote, sem automatizar toda a lista.
 3. GitHub Actions `pull_request` calcula observação e plano, executa testes, e faz **audit-only** se o manifesto mudou. Conferir logs/artefato `m2d-ds-branch-batch-audit-<run>` e status **PASS** antes de marcar a PR pronta.
 4. Comparar novamente SHA da PR e da `main`, checks e ausência de drift. Mesclar por **merge commit**. O push para `main` do manifesto aciona `apply` com `MOBILIPRESENTER2D_DESIGNSYSTEM_BRANCH_HYGIENE_AUTHORIZED=1` dentro do job; não expor essa flag como permissão generalizada.
-5. Exigir log/artefato `m2d-ds-branch-batch-receipt-<run>` com `status=PASS`, `mode=apply`, `count=N`, `readback=PASS`. Consultar GitHub novamente e confirmar a ausência de **cada** ref. Atualizar o handover com PR, commits, SHA das refs, runs e contagem; não reutilizar manifesto consumido.
+5. Exigir log/artefato `m2d-ds-branch-batch-receipt-<run>` com `status=PASS`, `mode=apply`, `count=N`, `readback=PASS`. Consultar GitHub novamente e confirmar a ausência de **cada** ref. Preservar os recibos e vínculos para PR/run/refs exatas; derivar o inventário atual sob demanda, sem atualizar um handover a cada mudança transitória. Não reutilizar manifesto consumido.
 6. Se o gate abortar, **não** tentar delete manual e **não** fazer force-push. Investigar causa (SHA alterado, PR aberta, workflow dependente, árvore não idêntica, paginação, head de `main` ou autorização) e rever lote em nova PR. Geração de branch operacional pode neutralizar parcialmente a redução líquida; não criar lotes para trocar uma branch operacional por outra sem vantagem real.
 
 ### Exemplos dos dois tipos de entrada
@@ -52,6 +52,10 @@ O ruleset histórico de tags `ds-history/2026-10-27/*` permanece intacto. O pós
 ```
 
 *Os valores de exemplo acima são ilustrativos e nunca devem ser aplicados.* `ops/branch-dispositions.json` contém os HOLDs explícitos. **Nenhum comando de exclusão livre** é suportado pelo fluxo.
+
+## Anexo histórico — ciclos de 26–27/10/2026
+
+Todo o conteúdo desta seção e de suas subseções é uma evidência datada. Os HOLDs, contagens, PRs abertas e próximas metas abaixo **não são o estado operacional vigente**, e não são autorização para mutação. Para o presente, observar as refs atuais, resolver PRs, conferir políticas e recibos conforme o procedimento acima. Os lotes #145/#146 de 28/11 são consumidos; não reexecutar seus manifestos.
 
 ### Inventário de pendências (26/10, snapshot antes do primeiro batch do novo executor)
 
