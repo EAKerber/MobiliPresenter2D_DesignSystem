@@ -6,6 +6,7 @@ This entry point is durable guidance, **not a live inventory**. Resolve moving r
 
 | Question | Source of authority |
 |---|---|
+| General execution method (all backlogs; v0.9 amendment) | [Execution protocol](architecture/EXECUTION_PROTOCOL.md) |
 | Intended architecture, dependencies and DoD | [Plano Diretor v0.9](architecture/MOBILIPRESENTER2D_PLANO_DIRETOR_CONSOLIDADO_v0.9.md) and its homologated decisions/emendas |
 | Design decisions and published tokens | [decisions.json](../decisions.json), applicable export manifests and their exact source pins |
 | 125-ID execution knowledge | [Product register on development](https://github.com/EAKerber/MobiliPresenter2D/blob/development/docs/architecture/plan-v0.9-execution-register.json); read the actual current ref and do not interpret the editorial planState as implementation |
