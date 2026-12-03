@@ -47,7 +47,7 @@
     "commonUncertaintyFlag": "backdrop-filter",
     "provisionalClass": "U3 spatial paint/composition",
     "productCurrentEvidence": {
-      "developmentCommit": "02bffdaae616421b1720f38e7e28422552184ccf",
+      "developmentCommit": "bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
       "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
       "mainStylesCssBlobSha": "02c82a1a925c5b672a2e625b861b4a79f2630f43",
       "stylesEqualBetweenMainAndDevelopment": false,
@@ -55,7 +55,29 @@
       "css00SourceCommit": "485e78c38eaff6a316b1f0c0cdb478c4ab3ef59f",
       "css00SourceCssBlobSha": "4fe3fb02fff44cc38e55ce6bee2569bdf48b4d15",
       "css00UncertaintyRows": 130,
-      "caveat": "CSS-00 has 130 aggregate uncertainty rows across eight states but no per-selector crosswalk; hosted Config/Admin/Access and visual raster proof remain unmeasured."
+      "caveat": "CSS-00 uncertainty remains an aggregate 130-row snapshot from its recorded 2026-12-02 source evidence, without a selector-by-selector crosswalk. The exact historic 2026-11-09 Product commit remains UNKNOWN. Hosted and raster proof remain unmeasured.",
+      "previousDevelopmentCapture": {
+        "developmentCommit": "02bffdaae616421b1720f38e7e28422552184ccf",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "css00SummaryBlobSha": "69afa1f1cf67cf49cae65fc58ed09a79a45a4d1f",
+        "css00SourceCommit": "485e78c38eaff6a316b1f0c0cdb478c4ab3ef59f",
+        "css00SourceCssBlobSha": "4fe3fb02fff44cc38e55ce6bee2569bdf48b4d15",
+        "css00UncertaintyRows": 130,
+        "asOf": "2026-12-02 CSS-00 source captures",
+        "note": "Preserved as historical capture context; the CSS-00 row count is not a fresh 2026-12-03 measurement."
+      },
+      "currentSourceReadbackAt": "2026-12-03T01:44:45Z",
+      "currentSourceBlobs": {
+        "app/config/index.html": "612db51043e915bf22bd6522fd9940c245071b24",
+        "app/styles.css": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "app/ui-theme.css": "4fe3fb02fff44cc38e55ce6bee2569bdf48b4d15",
+        "app/core/stone.js": "bbe9531e2d5371f4c9cdfc7631a75a86391e26c5",
+        "app/app.js": "0d363f1e3d5e0dbb7cb57d1f439171ab89fa334d",
+        "app/core/scene-component.js": "94130bd00d471cc64af196dde78870aac2788263",
+        "app/core/scene-component.css": "7bbc0b8014346a981b9135e73dba884cc720f7e9",
+        "app/core/ui-theme.js": "8c212061cf6c8f46099f23c28cf297cfb48ce50d"
+      },
+      "currentSourceReadbackMeaning": "All eight runtime source blobs above match Product development@02bffda, the prior selector-token scan pin. Per-row token-presence values remain applicable to those exact blobs. This does not establish route runtime, hosted Config/Admin/Access behavior, composited paint, or visual approval."
     },
     "sourceProvenanceLimit": "Historic source names MobiliPresenter2D-dev-static-1a69ff7 but provides no exact Product commit SHA."
   },
@@ -94,7 +116,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -127,7 +149,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -160,7 +182,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -193,7 +215,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -226,7 +248,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -259,7 +281,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -292,7 +314,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -325,7 +347,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -358,7 +380,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -391,7 +413,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -424,7 +446,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -457,7 +479,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -490,7 +512,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -523,7 +545,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -556,7 +578,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -589,7 +611,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -622,7 +644,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -655,7 +677,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -688,7 +710,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -721,7 +743,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -754,7 +776,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -787,7 +809,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -820,7 +842,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -853,7 +875,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -886,7 +908,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -919,7 +941,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -952,7 +974,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -985,7 +1007,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1018,7 +1040,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1051,7 +1073,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1084,7 +1106,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1117,7 +1139,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1150,7 +1172,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1183,7 +1205,7 @@
         "fontSize": 11
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1216,7 +1238,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1249,7 +1271,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1282,7 +1304,7 @@
         "fontSize": 11
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1315,7 +1337,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1348,7 +1370,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1381,7 +1403,7 @@
         "fontSize": 11
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1414,7 +1436,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1447,7 +1469,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1480,7 +1502,7 @@
         "fontSize": 11
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1513,7 +1535,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1546,7 +1568,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1579,7 +1601,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1612,7 +1634,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1645,7 +1667,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1678,7 +1700,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1711,7 +1733,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1744,7 +1766,7 @@
         "fontSize": 11
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1777,7 +1799,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1810,7 +1832,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1843,7 +1865,7 @@
         "fontSize": 11
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1876,7 +1898,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1909,7 +1931,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1942,7 +1964,7 @@
         "fontSize": 11
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -1975,7 +1997,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2008,7 +2030,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2041,7 +2063,7 @@
         "fontSize": 11
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2074,7 +2096,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2107,7 +2129,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2140,7 +2162,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2173,7 +2195,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2206,7 +2228,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2239,7 +2261,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2272,7 +2294,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2305,7 +2327,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2338,7 +2360,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2371,7 +2393,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2404,7 +2426,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2437,7 +2459,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2470,7 +2492,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2503,7 +2525,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2536,7 +2558,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2569,7 +2591,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2602,7 +2624,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2635,7 +2657,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2668,7 +2690,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2701,7 +2723,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2734,7 +2756,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2767,7 +2789,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2800,7 +2822,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2833,7 +2855,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2866,7 +2888,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2899,7 +2921,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2932,7 +2954,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2965,7 +2987,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -2998,7 +3020,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -3031,7 +3053,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -3064,7 +3086,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -3097,7 +3119,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -3130,7 +3152,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -3163,7 +3185,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": true,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -3196,7 +3218,7 @@
         "fontSize": 12
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -3229,7 +3251,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -3262,7 +3284,7 @@
         "fontSize": 10
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
@@ -3295,7 +3317,7 @@
         "fontSize": 16
       },
       "currentSourceCheck": {
-        "productDevelopmentRef": "development@02bffdaae616421b1720f38e7e28422552184ccf",
+        "productDevelopmentRef": "development@bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
         "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
         "rightmostSelectorTokensPresent": false,
         "meaning": "token presence is source correspondence only, not current runtime or visual proof"
