@@ -1,0 +1,3327 @@
+{
+  "schema": "DS.CSS01.ConfigUncertaintyClassification/1",
+  "createdAt": "2026-12-03",
+  "objective": "Classify, without overclaiming, all 98 historical uncertain CSSOM rows from the DS05A /config/ capture.",
+  "findings": {
+    "rows": 98,
+    "uniqueDOMNodes": "not inferable; the source contains parent plus nested text rows",
+    "historicalStates": [
+      {
+        "theme": "light",
+        "width": 390,
+        "layoutProfile": "compact",
+        "rows": 16
+      },
+      {
+        "theme": "dark",
+        "width": 390,
+        "layoutProfile": "compact",
+        "rows": 16
+      },
+      {
+        "theme": "light",
+        "width": 1050,
+        "layoutProfile": "stacked",
+        "rows": 17
+      },
+      {
+        "theme": "dark",
+        "width": 1050,
+        "layoutProfile": "stacked",
+        "rows": 17
+      },
+      {
+        "theme": "light",
+        "width": 1366,
+        "layoutProfile": "side-rail",
+        "rows": 16
+      },
+      {
+        "theme": "dark",
+        "width": 1366,
+        "layoutProfile": "side-rail",
+        "rows": 16
+      }
+    ],
+    "allRowsVisibleTextRecords": true,
+    "commonUncertaintyFlag": "backdrop-filter",
+    "provisionalClass": "U3 spatial paint/composition",
+    "productCurrentEvidence": {
+      "developmentCommit": "bc2c53b54b6c1bb1cfada0eb81dd22c32c8c6a20",
+      "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+      "mainStylesCssBlobSha": "02c82a1a925c5b672a2e625b861b4a79f2630f43",
+      "stylesEqualBetweenMainAndDevelopment": false,
+      "css00SummaryBlobSha": "69afa1f1cf67cf49cae65fc58ed09a79a45a4d1f",
+      "css00SourceCommit": "485e78c38eaff6a316b1f0c0cdb478c4ab3ef59f",
+      "css00SourceCssBlobSha": "4fe3fb02fff44cc38e55ce6bee2569bdf48b4d15",
+      "css00UncertaintyRows": 130,
+      "caveat": "CSS-00 uncertainty remains an aggregate 130-row snapshot from its recorded 2026-12-02 source evidence, without a selector-by-selector crosswalk. The exact historic 2026-11-09 Product commit remains UNKNOWN. Hosted and raster proof remain unmeasured.",
+      "previousDevelopmentCapture": {
+        "developmentCommit": "02bffdaae616421b1720f38e7e28422552184ccf",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "css00SummaryBlobSha": "69afa1f1cf67cf49cae65fc58ed09a79a45a4d1f",
+        "css00SourceCommit": "485e78c38eaff6a316b1f0c0cdb478c4ab3ef59f",
+        "css00SourceCssBlobSha": "4fe3fb02fff44cc38e55ce6bee2569bdf48b4d15",
+        "css00UncertaintyRows": 130,
+        "asOf": "2026-12-02 CSS-00 source captures",
+        "note": "Preserved as historical capture context; the CSS-00 row count is not a fresh 2026-12-03 measurement."
+      },
+      "currentSourceReadbackAt": "2026-12-03T01:44:45Z",
+      "currentSourceBlobs": {
+        "app/config/index.html": "612db51043e915bf22bd6522fd9940c245071b24",
+        "app/styles.css": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "app/ui-theme.css": "4fe3fb02fff44cc38e55ce6bee2569bdf48b4d15",
+        "app/core/stone.js": "bbe9531e2d5371f4c9cdfc7631a75a86391e26c5",
+        "app/app.js": "0d363f1e3d5e0dbb7cb57d1f439171ab89fa334d",
+        "app/core/scene-component.js": "94130bd00d471cc64af196dde78870aac2788263",
+        "app/core/scene-component.css": "7bbc0b8014346a981b9135e73dba884cc720f7e9",
+        "app/core/ui-theme.js": "8c212061cf6c8f46099f23c28cf297cfb48ce50d"
+      },
+      "currentSourceReadbackMeaning": "All eight runtime source blobs above match Product development@02bffda, the prior selector-token scan pin. Per-row token-presence values remain applicable to those exact blobs. This does not establish route runtime, hosted Config/Admin/Access behavior, composited paint, or visual approval."
+    },
+    "sourceProvenanceLimit": "Historic source names MobiliPresenter2D-dev-static-1a69ff7 but provides no exact Product commit SHA."
+  },
+  "classificationRules": {
+    "preserveEachHistoricRow": true,
+    "doNotTreatRowsAsUniqueVisualLocations": true,
+    "doNotInferDefectOrDesignAcceptanceFromUncertainty": true,
+    "doNotClaimHistoricToCurrentRuntimeIdentityFromTokenPresence": true,
+    "affectedPackagesRemainEmptyUntilOwnershipIsVerified": true
+  },
+  "occurrences": [
+    {
+      "id": "DS05A-20261109-S01-U001",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 0,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1Módulos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U002",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 1,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U003",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span.flow-step__label",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 2,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Módulos",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U004",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 3,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2Acabamentos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U005",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 4,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U006",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 5,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Acabamentos",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U007",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 6,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3Serviços",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U008",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 7,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U009",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 8,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Serviços",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U010",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 9,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4Resumo",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U011",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 10,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U012",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 11,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Resumo",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U013",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > span",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 12,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa da composição",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U014",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > strong",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 13,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "R$ 8.740,00",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U015",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > small",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 14,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S01-U016",
+      "route": "/config/",
+      "component": "other",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > button#nextStepButton",
+      "theme": "light",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 15,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Continuar para acabamentos →",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U001",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 0,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1Módulos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U002",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 1,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U003",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span.flow-step__label",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 2,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Módulos",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U004",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 3,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2Acabamentos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U005",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 4,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U006",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 5,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Acabamentos",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U007",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 6,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3Serviços",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U008",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 7,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U009",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 8,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Serviços",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U010",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 9,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4Resumo",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U011",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 10,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U012",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 11,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Resumo",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U013",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > span",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 12,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa da composição",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U014",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > strong",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 13,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "R$ 8.740,00",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U015",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > small",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 14,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S02-U016",
+      "route": "/config/",
+      "component": "other",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > button#nextStepButton",
+      "theme": "dark",
+      "state": "compact:390px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 15,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Continuar para acabamentos →",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U001",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 0,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1Módulos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U002",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 1,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1",
+        "fontSize": 11
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U003",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span.flow-step__label",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 2,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Módulos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U004",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 3,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2Acabamentos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U005",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 4,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2",
+        "fontSize": 11
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U006",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 5,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Acabamentos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U007",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 6,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3Serviços",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U008",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 7,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3",
+        "fontSize": 11
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U009",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 8,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Serviços",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U010",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 9,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4Resumo",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U011",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 10,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4",
+        "fontSize": 11
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U012",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 11,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Resumo",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U013",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button#mobileSceneRepin",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 12,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "⌖ Fixar cena",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U014",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > span",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 13,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa da composição",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U015",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > strong",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 14,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "R$ 8.740,00",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U016",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > small",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 15,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S03-U017",
+      "route": "/config/",
+      "component": "other",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > button#nextStepButton",
+      "theme": "light",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 16,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Continuar para acabamentos →",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U001",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 0,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1Módulos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U002",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 1,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1",
+        "fontSize": 11
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U003",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span.flow-step__label",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 2,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Módulos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U004",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 3,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2Acabamentos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U005",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 4,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2",
+        "fontSize": 11
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U006",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 5,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Acabamentos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U007",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 6,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3Serviços",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U008",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 7,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3",
+        "fontSize": 11
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U009",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 8,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Serviços",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U010",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 9,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4Resumo",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U011",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 10,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4",
+        "fontSize": 11
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U012",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 11,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Resumo",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U013",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button#mobileSceneRepin",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 12,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "⌖ Fixar cena",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U014",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > span",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 13,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa da composição",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U015",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > strong",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 14,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "R$ 8.740,00",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U016",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > small",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 15,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S04-U017",
+      "route": "/config/",
+      "component": "other",
+      "selector": "html > body.has-mobile-scene-pin.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > button#nextStepButton",
+      "theme": "dark",
+      "state": "stacked:1050px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 16,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Continuar para acabamentos →",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U001",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 0,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1Módulos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U002",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 1,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U003",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span.flow-step__label",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 2,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Módulos",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U004",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 3,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2Acabamentos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U005",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 4,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U006",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 5,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Acabamentos",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U007",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 6,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3Serviços",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U008",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 7,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U009",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 8,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Serviços",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U010",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 9,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4Resumo",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U011",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 10,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U012",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 11,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Resumo",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U013",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > span",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 12,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa da composição",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U014",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > strong",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 13,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "R$ 8.740,00",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U015",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > small",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 14,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S05-U016",
+      "route": "/config/",
+      "component": "other",
+      "selector": "html > body.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > button#nextStepButton",
+      "theme": "light",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 15,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Continuar para acabamentos →",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U001",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 0,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1Módulos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U002",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 1,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "1",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U003",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step.is-active > span.flow-step__label",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 2,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Módulos",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U004",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 3,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2Acabamentos",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U005",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 4,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "2",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U006",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 5,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Acabamentos",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U007",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 6,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3Serviços",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U008",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 7,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "3",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U009",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 8,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Serviços",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U010",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "html > body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 9,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4Resumo",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U011",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 10,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "4",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U012",
+      "route": "/config/",
+      "component": "flow-navigation",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > nav.flow-nav > button.flow-step > span.flow-step__label",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 11,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Resumo",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": true,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U013",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > span",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 12,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa da composição",
+        "fontSize": 12
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U014",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > strong",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 13,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "R$ 8.740,00",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U015",
+      "route": "/config/",
+      "component": "other",
+      "selector": "body.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > p#configurationValue > small",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 14,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Estimativa",
+        "fontSize": 10
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    },
+    {
+      "id": "DS05A-20261109-S06-U016",
+      "route": "/config/",
+      "component": "other",
+      "selector": "html > body.has-bottom-dock > main.workspace > aside.controls > footer.flow-actions > button#nextStepButton",
+      "theme": "dark",
+      "state": "side-rail:1366px:validated",
+      "backgroundModel": "ancestor backdrop-filter; CSSOM color stack does not reconstruct spatially composited paint",
+      "sourceSha": "UNKNOWN: historic artifact names checkout but records no Product commit SHA",
+      "uncertaintyClass": "U3-provisional",
+      "affectedPackages": [],
+      "requiredProof": "Match the occurrence to current source at exact SHA; capture the composited region raster in this theme/state and group overlapping parent/nested text without dropping rows.",
+      "status": "classified-cause-pending-current-match-and-raster",
+      "owner": "CSS-01",
+      "sourceEvidence": {
+        "artifactPath": "evidence/ds05a-runtime-2026-11-09/runtime_cssom.json",
+        "artifactBlobSha": "5b83d62139691f54a6cc26e47fc720ff8401abc8",
+        "checkout": "MobiliPresenter2D-dev-static-1a69ff7",
+        "occurrenceIndex": 15,
+        "reportedFlags": [
+          "backdrop-filter"
+        ],
+        "visible": true,
+        "text": "Continuar para acabamentos →",
+        "fontSize": 16
+      },
+      "currentSourceCheck": {
+        "productDevelopmentRef": "development@bb43205fac7c5245e7f80db9ce95c5f66432a697",
+        "stylesCssBlobSha": "95c0f6e0b4819244fc588ba69c22f80199cfd293",
+        "rightmostSelectorTokensPresent": false,
+        "meaning": "token presence is source correspondence only, not current runtime or visual proof"
+      }
+    }
+  ]
+}
