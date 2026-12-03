@@ -54,8 +54,8 @@
       "css00SummaryBlobSha": "69afa1f1cf67cf49cae65fc58ed09a79a45a4d1f",
       "css00SourceCommit": "485e78c38eaff6a316b1f0c0cdb478c4ab3ef59f",
       "css00SourceCssBlobSha": "4fe3fb02fff44cc38e55ce6bee2569bdf48b4d15",
-      "css00UncertaintyRows": 0,
-      "caveat": "CSS-00 is a summary, not a per-selector crosswalk; hosted Config/Admin/Access and visual raster proof remain unmeasured."
+      "css00UncertaintyRows": 130,
+      "caveat": "CSS-00 has 130 aggregate uncertainty rows across eight states but no per-selector crosswalk; hosted Config/Admin/Access and visual raster proof remain unmeasured."
     },
     "sourceProvenanceLimit": "Historic source names MobiliPresenter2D-dev-static-1a69ff7 but provides no exact Product commit SHA."
   },
