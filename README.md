@@ -2,6 +2,7 @@
 
 > **Current project entry point:** [operational handover](docs/HANDOVER_CURRENT.md). It records a live point-in-time readback; re-resolve refs before dependent work.
 >
+> **Execution method (all backlogs):** [General execution protocol](docs/architecture/EXECUTION_PROTOCOL.md), including the v0.9 methodological amendment.
 > **Architecture method:** [Plano Diretor v0.9](docs/architecture/MOBILIPRESENTER2D_PLANO_DIRETOR_CONSOLIDADO_v0.9.md).
 > **Product execution status:** [125-ID register](https://github.com/EAKerber/MobiliPresenter2D/blob/development/docs/architecture/plan-v0.9-execution-register.json).
 > **Design decisions:** [`decisions.json`](decisions.json).
