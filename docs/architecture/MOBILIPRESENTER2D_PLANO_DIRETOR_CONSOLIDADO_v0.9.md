@@ -674,10 +674,10 @@ Esse será o princípio usado para construir os próximos capítulos.
 
 - [Contrato ARC-01…ARC-16](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/main/docs/ARCHITECTURE_DECISIONS_ARC01_ARC16_AND_EXECUTION_2026-10-21.md)
 - [Plano diretor G0–G8](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/main/docs/architecture/DESIGN-SYSTEM-CONSOLIDATION-MASTER-PLAN-2026-10-20.md)
-- [Crosswalk de execução atualizado — PR #119](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ARCHITECTURE_EXECUTION_CROSSWALK_2026-11-15.md)
-- [Checkpoint G0–G8 até 16/11](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/evidence/architecture/architecture-g0-g8-current-checkpoint-2026-11-09.md)
-- [Inventário ARC-13 após #277](https://github.com/EAKerber/MobiliPresenter2D/blob/docs/arc13-post-273-reconciliation-20261114/docs/architecture/arc13/inventory-reconciliation-post-277-2026-11-16.md)
-- [Auditoria ARC-15 de testes](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ARC15_VERIFICATION_INVENTORY_2026-11-15.md)
+- [Crosswalk de execução atualizado — PR #119](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ARCHITECTURE_EXECUTION_CROSSWALK_2026-11-15.md)
+- [Checkpoint G0–G8 até 16/11](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/evidence/architecture/architecture-g0-g8-current-checkpoint-2026-11-09.md)
+- [Inventário ARC-13 após #277](https://github.com/EAKerber/MobiliPresenter2D/blob/82cca3b5b5b9cdc91c84f7dc50167c965bd231a7/docs/architecture/arc13/inventory-reconciliation-post-277-2026-11-16.md)
+- [Auditoria ARC-15 de testes](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ARC15_VERIFICATION_INVENTORY_2026-11-15.md)
 - [PR #280 — correção do replay de vidro](https://github.com/EAKerber/MobiliPresenter2D/pull/280)
 - [Issue #232 — pré-condições do Configurador](https://github.com/EAKerber/MobiliPresenter2D/issues/232)
 
@@ -1788,7 +1788,7 @@ O que deve mudar:
 - [Controlador de tema](https://github.com/EAKerber/MobiliPresenter2D/blob/development/app/core/ui-theme.js)
 - [Componente de cena](https://github.com/EAKerber/MobiliPresenter2D/blob/development/app/core/scene-component.js)
 - [Projeção pública segura](https://github.com/EAKerber/MobiliPresenter2D/blob/development/app/core/public-module-projection.js)
-- [Revisão operacional ARC/V/G](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ARCHITECTURE_EXECUTION_CROSSWALK_2026-11-15.md)
+- [Revisão operacional ARC/V/G](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ARCHITECTURE_EXECUTION_CROSSWALK_2026-11-15.md)
 
 **Estado:** Parte II concluída como proposta de revisão. Nenhum contrato homologado foi alterado e nenhum arquivo foi modificado.
 
@@ -3043,7 +3043,7 @@ A melhor arquitetura continuará sendo aquela com menos autoridades independente
 - [Pin contextual do Produto](https://github.com/EAKerber/MobiliPresenter2D/blob/development/design-system/pins/vis-002/context-v0.3.0/PIN.json)
 - [Workflow de contraste público](https://github.com/EAKerber/MobiliPresenter2D/blob/development/.github/workflows/development-public-contrast-semantic.yml)
 - [Teste raster VIS-002C](https://github.com/EAKerber/MobiliPresenter2D/blob/development/tests/vis002c-v03-scoped-raster.mjs)
-- [DS-05A — comparação de CSS e incertezas](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/evidence/architecture/ds05a-current-product-css-provenance-2026-11-15.md)
+- [DS-05A — comparação de CSS e incertezas](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/evidence/architecture/ds05a-current-product-css-provenance-2026-11-15.md)
 - [PR #271 — correções DS-04](https://github.com/EAKerber/MobiliPresenter2D/pull/271)
 - [Issue #208 — cobertura de temas e contrastes](https://github.com/EAKerber/MobiliPresenter2D/issues/208)
 - [Issue #216 — pares contextuais públicos](https://github.com/EAKerber/MobiliPresenter2D/issues/216)
@@ -4878,9 +4878,9 @@ O melhor caminho é **promover implementações existentes a autoridades efetiva
 - [Teste do header secundário Viewer](https://github.com/EAKerber/MobiliPresenter2D/blob/development/tests/viewer-secondary-header-browser-gate.mjs)
 - [Gate do controlador público](https://github.com/EAKerber/MobiliPresenter2D/blob/development/tests/public-header-controller-gate.mjs)
 - [Teste de accordion](https://github.com/EAKerber/MobiliPresenter2D/blob/development/tests/how-accordion-grid-browser-gate.mjs)
-- [G3 — matriz de componentes e estados](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/evidence/architecture/g3-control-families-static-matrix-2026-11-13.md)
-- [UI-ADR-004 — limites de reutilização](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ui-adr-004-cross-page-reuse-gate-2026-10-20.md)
-- [Inventário de ownership DOM/JS](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/dom-js-component-ownership-2026-10-20.md)
+- [G3 — matriz de componentes e estados](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/evidence/architecture/g3-control-families-static-matrix-2026-11-13.md)
+- [UI-ADR-004 — limites de reutilização](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ui-adr-004-cross-page-reuse-gate-2026-10-20.md)
+- [Inventário de ownership DOM/JS](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/dom-js-component-ownership-2026-10-20.md)
 
 **Limite desta etapa:** a análise verifica código e evidências existentes. Os testes citados não foram reexecutados aqui. Seus resultados históricos são referências para planejar a validação dos heads atuais, não certificações novas de runtime.
 
@@ -6725,8 +6725,8 @@ A boa arquitetura nesse ponto não é a que torna todos os consumidores iguais.
 - [Teste da autorização de preço](https://github.com/EAKerber/MobiliPresenter2D/blob/development/tests/viewer-base-price-publication.test.cjs)
 - [Teste browser de preços](https://github.com/EAKerber/MobiliPresenter2D/blob/development/tests/viewer-base-price-browser-gate.mjs)
 - [Contrato arquitetural ARC-01…16](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/main/docs/ARCHITECTURE_DECISIONS_ARC01_ARC16_AND_EXECUTION_2026-10-21.md)
-- [Inventário e reconciliação ARC-13](https://github.com/EAKerber/MobiliPresenter2D/blob/docs/arc13-post-273-reconciliation-20261114/docs/architecture/arc13/inventory-reconciliation-post-277-2026-11-16.md)
-- [Matriz ARC-15 de assertions e publicação](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ARC15_ASSERTION_MATRIX_PUBLISHED_CONFIG_2026-11-16.md)
+- [Inventário e reconciliação ARC-13](https://github.com/EAKerber/MobiliPresenter2D/blob/82cca3b5b5b9cdc91c84f7dc50167c965bd231a7/docs/architecture/arc13/inventory-reconciliation-post-277-2026-11-16.md)
+- [Matriz ARC-15 de assertions e publicação](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ARC15_ASSERTION_MATRIX_PUBLISHED_CONFIG_2026-11-16.md)
 
 **Limite de evidência:** esta etapa utilizou leitura do código, PRs, contratos, relatórios e testes existentes. Não foram executadas novas chamadas de API, autenticação, publicação, testes browser ou alterações em armazenamento.
 
@@ -8837,10 +8837,10 @@ Finalmente, otimizar a seleção de testes e integrar os resultados ao DoD opera
 
 **Inventários e método**
 
-- [ARC-15 — inventário de verificações](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ARC15_VERIFICATION_INVENTORY_2026-11-15.md)
-- [ARC-15 — matriz de assertions V5/API](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ARC15_ASSERTION_MATRIX_PUBLISHED_CONFIG_2026-11-16.md)
+- [ARC-15 — inventário de verificações](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ARC15_VERIFICATION_INVENTORY_2026-11-15.md)
+- [ARC-15 — matriz de assertions V5/API](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ARC15_ASSERTION_MATRIX_PUBLISHED_CONFIG_2026-11-16.md)
 - [Contrato de autoridade de CI](https://github.com/EAKerber/MobiliPresenter2D/blob/main/docs/architecture/ci-authority-contract-2026-10-05.md)
-- [Crosswalk arquitetural](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ARCHITECTURE_EXECUTION_CROSSWALK_2026-11-15.md)
+- [Crosswalk arquitetural](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ARCHITECTURE_EXECUTION_CROSSWALK_2026-11-15.md)
 
 **Workflows e fixtures**
 
@@ -10944,7 +10944,7 @@ Nenhum desses instrumentos precisa substituir os demais.
 - [Design System](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem)
 - [Decisões D01–D04](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/main/docs/APPROVALS_D01_D04_2026-10-26.md)
 - [Handover development](https://github.com/EAKerber/MobiliPresenter2D/blob/development/docs/handoffs/HANDOVER_DEVELOPMENT_2026-10-27.md)
-- [Crosswalk ARC/G](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ARCHITECTURE_EXECUTION_CROSSWALK_2026-11-15.md)
+- [Crosswalk ARC/G](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ARCHITECTURE_EXECUTION_CROSSWALK_2026-11-15.md)
 
 #### PRs abertas
 
@@ -12387,9 +12387,9 @@ O DoD determina quando uma entrega terminou.
 - [Produto — repositório principal](https://github.com/EAKerber/MobiliPresenter2D)
 - [Design System](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem)
 - [Decisões D01–D04](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/main/docs/APPROVALS_D01_D04_2026-10-26.md)
-- [Crosswalk atual ARC/G](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ARCHITECTURE_EXECUTION_CROSSWALK_2026-11-15.md)
+- [Crosswalk atual ARC/G](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ARCHITECTURE_EXECUTION_CROSSWALK_2026-11-15.md)
 - [Handover development](https://github.com/EAKerber/MobiliPresenter2D/blob/development/docs/handoffs/HANDOVER_DEVELOPMENT_2026-10-27.md)
-- [ARC-15 — verificações](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/docs/architecture-status-20261109/docs/architecture/ARC15_VERIFICATION_INVENTORY_2026-11-15.md)
+- [ARC-15 — verificações](https://github.com/EAKerber/MobiliPresenter2D_DesignSystem/blob/9f29e3fb8810b33bdda0904826b0e55fc7019506/docs/architecture/ARC15_VERIFICATION_INVENTORY_2026-11-15.md)
 - [Netlify — Deploy Previews](https://docs.netlify.com/deploy/deploy-types/deploy-previews/)
 - [Netlify — Stop/activate builds](https://docs.netlify.com/build/configure-builds/stop-or-activate-builds/)
 
