@@ -11172,7 +11172,7 @@ O campo não deve conter apenas uma lista de IDs sem explicar o tipo de relaçã
 
 A lista abaixo reúne **125 IDs**, incluindo tarefas de método, revisão arquitetural, implementação, verificação, integração e consolidação documental.
 
-Esses IDs não representam 137 PRs nem 137 alterações independentes.
+Esses IDs não representam 125 PRs nem 125 alterações independentes.
 
 Vários pertencem ao mesmo pacote técnico.
 
@@ -11997,7 +11997,7 @@ Uma estrutura de dados ou dashboard só se justifica se o volume de atualizaçõ
 
 O histórico demonstra que percentuais manuais podem transmitir precisão indevida.
 
-A criação das 125 entradas não significa que existem 137 unidades equivalentes de trabalho.
+A criação das 125 entradas não significa que existem 125 unidades equivalentes de trabalho.
 
 Algumas são pequenas decisões.
 
