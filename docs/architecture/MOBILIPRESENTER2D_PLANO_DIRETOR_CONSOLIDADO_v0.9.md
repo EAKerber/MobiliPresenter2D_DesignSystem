@@ -12226,23 +12226,14 @@ Backlog, prioridades, marcos e caminhos críticos.
 
 ### 16.3 Anexos
 
-**Anexo A:** DoD global.
+A edição consolidada utiliza os anexos abaixo. A lista A–I prevista durante o planejamento foi reorganizada nesta edição.
 
-**Anexo B:** Lista operacional integral de IDs.
+- [Anexo A — Registro canônico de IDs e estados iniciais](#anexo-a)
+- [Anexo B — Reconciliações editoriais e alertas de consistência](#anexo-b)
+- [Anexo C — Proveniência dos oito anexos](#anexo-c)
+- [Anexo D — Política operacional Netlify](#anexo-d)
 
-**Anexo C:** Timeline.
-
-**Anexo D:** Bundles de testes.
-
-**Anexo E:** Matriz ARC/G/IDs.
-
-**Anexo F:** Matriz de dependências.
-
-**Anexo G:** Registro de decisões e questões abertas.
-
-**Anexo H:** Referências técnicas.
-
-**Anexo I:** Glossário.
+Os critérios de conclusão, os bundles, as relações entre decisões e tarefas, as dependências e as referências técnicas devem ser consultados nas seções correspondentes dos capítulos. O Anexo C identifica os arquivos de origem pelos hashes registrados.
 
 ### 16.4 Regra de consolidação editorial
 
