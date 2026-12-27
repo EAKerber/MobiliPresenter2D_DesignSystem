@@ -36,6 +36,7 @@ toc: false
 - [Anexo B — Notas de reconciliação editorial](#anexo-b)
 - [Anexo C — Proveniência dos oito anexos](#anexo-c)
 - [Anexo D — Política operacional de Netlify via navegador](#anexo-d)
+- [Anexo E — Emenda de escopo para o modelo comercial](#anexo-e)
 
 ---
 
@@ -12577,3 +12578,27 @@ A verificação e a eventual alteração da política de Deploy Previews no Netl
 **OPS-NET-002** só existe como ação se a decisão resultante justificar alteração e houver autorização específica. Desligar previews de PR não deve inadvertidamente interromper os builds de produção.
 
 **Estado na data desta edição:** avaliação não executada; configuração não modificada.
+
+---
+
+<a id="anexo-e"></a>
+# Anexo E — Emenda de escopo para o modelo comercial
+
+**Origem:** conversa de revisão comercial indicada pelo usuário em 27/12/2026. A prova isolada descrita na conversa usou o leitor V5 e o cálculo do Produto no commit `b372dedf538ee98c6370e5ca945134fdcd17d61e`. Relatou 4/4 testes locais e 21 fontes verificadas. A prova utilizou um adaptador e dados sintéticos. A publicação V5 real e a autorização por negociação/vendedor permaneceram sem comprovação naquela prova.
+
+## Contratos a preservar na série de modelo de dados
+
+- Campanhas têm identidade, nome, endereço e vigência. Preservar as datas originais e distinguir a vigência efetiva quando houver extensão ou redução, com marcador explícito da alteração.
+- Cada campanha pode reunir coleções de móveis para apartamentos distintos. Cada coleção mantém seus módulos e sua identidade, sem depender de uma cozinha global. Preços devem ser resolvidos pelo vínculo da campanha com a revisão do módulo e pela vigência aplicável.
+- Prever valor pós-campanha por módulo, com ativação configurável. Por padrão, a regra acompanha a vigência da campanha; um override explícito pode alterar a regra aplicável ao módulo. Ausência de vínculo ou de regra válida deve falhar de forma segura, sem preço global implícito.
+- Uma proposta nova deve refletir o preço vigente. Um contrato emitido conserva o preço e as condições registrados na emissão, mesmo após alteração de preços.
+- A autorização deve ser aplicada na fronteira real de acesso às negociações. Um vendedor não pode ler negociações de outro nem receber custo ou margem. Projeções de leitura devem manter esses campos fora da resposta destinada ao vendedor.
+- Reservar a associação futura de clientes às campanhas sem exigir sua implementação antecipada.
+
+## Critérios de verificação
+
+Usar fixtures anonimizadas de duas campanhas com preços diferentes para a mesma revisão de módulo. Verificar virada de vigência, vínculo ausente, regra pós-campanha e override, além da imutabilidade do contrato emitido diante de nova proposta. Exercitar a autorização real entre dois vendedores e a ausência de custo e margem na resposta. Reutilizar o leitor, o validador e o cálculo existentes quando aplicáveis.
+
+Registrar separadamente o que foi demonstrado localmente e o que foi comprovado na fronteira publicada. Adaptadores ou fixtures simulados não homologam publicação, autorização ou isolamento reais. A prova citada é referência de investigação; as evidências posteriores devem identificar SHA, ambiente, comandos e limites.
+
+Esta emenda orienta os contratos e o backlog posterior aos 125 IDs. Não renumera o backlog, não declara novos IDs concluídos e não autoriza por si só migração de banco, publicação ou alteração de permissões. Antes de implementar, reconciliar os requisitos com o esquema e os contratos atuais do Produto.
