@@ -33,3 +33,11 @@ Os três contextos da distribuição v0.2 — `.hero-description`, `.how-hero-no
 - `decisions.json` permanece byte-idêntico à fonte canônica; não há atribuição global em `:root`.
 - Eyebrows, assinaturas, Viewer, outras superfícies e tema escuro não são alterados.
 - O produto consome os arquivos fixados por hash em PR #241. O preview atualizado e os gates precisam passar antes de qualquer integração.
+
+## Contrato de consumo por papel — AR2-03
+
+A paleta de referência é uma fonte de valores para revisão. Seus nomes técnicos não autorizam uso global. A distribuição contextual v0.3 é a primeira família compartilhada de texto corrido aqui verificada. Seu papel é `textPrimary.light`, limitado aos dez seletores e fundos do mapa versionado. O produto decide onde consumir a propriedade; a distribuição não aplica `color` por conta própria.
+
+Para atualizar a família, conferir o blob de `decisions.json`, o papel e valor resolvidos, a autorização contextual, os fundos e os consumidores exatos. Validar CSS e manifesto pelo verificador existente e, no produto, conferir os imports, a cascata e a pintura nas rotas afetadas. Uma mudança de papel, contexto ou valor exige nova revisão. A exportação de referência e os aliases técnicos não substituem essa decisão.
+
+Para retirar a família, remover o import e as referências apenas nos consumidores mapeados, restaurar os valores locais previamente verificados ou a distribuição anterior quando aplicável e repetir a comparação visual. A v0.2 cobre oito contextos; os dois adicionais exigem restauração local verificada. Preservar os artefatos antigos e seus pins. O tema escuro e os demais componentes permanecem fora deste contrato.
