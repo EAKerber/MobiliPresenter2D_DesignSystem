@@ -24,6 +24,25 @@ assert.equal(blob(decisionsText),"63b60f8d87327c6fd1e80c8cdf4ff832c4089bfa","Can
 const decisions=JSON.parse(decisionsText);
 const vis=decisions.decisions.find(x=>x.id==="VIS-002");
 assert.equal(vis.approvedPalette.colors.textPrimary.light.toUpperCase(),"#292723");
+// Resolve the declared semantic role against the pinned decision, never by color similarity.
+const roleParts=mapping.roleRef.split(".");
+assert.equal(roleParts.shift(),"VIS-002");
+const resolved=roleParts.reduce((value,key)=>value?.[key],vis);
+assert.equal(typeof resolved,"string","Role must resolve in the canonical decision");
+assert.equal(resolved.toUpperCase(),mapping.value.toUpperCase());
+assert.equal(manifest.source.gitBlobSha,mapping.sourceDecisionGitBlob);
+assert.equal(manifest.theme,mapping.theme);
+assert.equal(manifest.constraints.onlyMeasuredContexts,true);
+assert.equal(manifest.constraints.darkThemeUnchanged,true);
+assert.equal(oldMap.constraints.globalUsage,false);
+const oldContexts=new Set(oldMap.contexts.map(c=>c.route+"|"+c.selector));
+const newContexts=new Set(mapping.contexts.map(c=>c.route+"|"+c.selector));
+assert.equal(oldContexts.size,8);
+assert.equal(newContexts.size,10);
+assert.ok([...oldContexts].every(c=>newContexts.has(c)),"Previous contexts must remain reversible");
+assert.equal(mapping.supersededMapping.version,oldMap.version);
+assert.equal(mapping.supersededMapping.roleRef,oldMap.roleRef);
+
 assert.equal(mapping.status,"scoped-candidate-user-authorized-2026-10-24; canonical-decision-file-unchanged");
 assert.equal(mapping.sourceDecisionGitBlob,"63b60f8d87327c6fd1e80c8cdf4ff832c4089bfa");
 assert.equal(mapping.roleRef,"VIS-002.approvedPalette.colors.textPrimary.light");
