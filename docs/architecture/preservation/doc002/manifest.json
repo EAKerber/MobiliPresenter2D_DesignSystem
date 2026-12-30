@@ -1,0 +1,48 @@
+{
+  "schema": "M2DDoc002Preservation/1",
+  "order": "I–VIII, exact bytes, no separators",
+  "sources": [
+    {
+      "name": "Texto colado (8).txt",
+      "sha256": "689470862b8e65363c4bcf128109ac178683913c3b288b3d0e04740a6f91ca8e",
+      "bytes": 36695
+    },
+    {
+      "name": "Texto colado (7).txt",
+      "sha256": "fe84cfbe87d37ca5d7f786e5a006e9818c0a58c86120a38fc943fc83904b7532",
+      "bytes": 51246
+    },
+    {
+      "name": "Texto colado (6).txt",
+      "sha256": "6fa0cb9c3192eb5a36e69ac3c391670eb22702d6ffd5d23cb776dff7ef9fac2d",
+      "bytes": 53149
+    },
+    {
+      "name": "Texto colado (5).txt",
+      "sha256": "80a6d25779ef6fa42c64a3576565595d2e47c4fe8321c9e9ca83e8f97d2a3193",
+      "bytes": 69208
+    },
+    {
+      "name": "Texto colado (4).txt",
+      "sha256": "daa22095b56007a5707028209935b7c0625c8cd996e2caead2039ee027e174f9",
+      "bytes": 70161
+    },
+    {
+      "name": "Texto colado (3).txt",
+      "sha256": "6eb5f13d7bd7cf5c57506ecc7e92da1c5913b0ca53383ab9af0081223e63fac9",
+      "bytes": 75106
+    },
+    {
+      "name": "Texto colado (2).txt",
+      "sha256": "ed2000c0b2e45f021d46e08d622cbf3871b6f331410b739516c8d4a91887e001",
+      "bytes": 71706
+    },
+    {
+      "name": "Texto colado(1).txt",
+      "sha256": "7ae965fe6a8d01a739da273358bc091a0d9c7654dac29d7e3356c4342ec3fa25",
+      "bytes": 50129
+    }
+  ],
+  "concatenationSha256": "0a787c1b18a62941ba5c6ac9d846eb81667b312cc721fbcf826f43c2b3f54cee",
+  "archiveSha256": "4a5db5000af1d5e4f54b82952913445a3efa5cce3fc6d5c0f60a4139b89a1d06"
+}

@@ -12564,6 +12564,8 @@ Os capítulos foram montados a partir dos oito arquivos recebidos, em ordem lóg
 | VII | `Texto colado (2).txt` | 2071 | `ed2000c0b2e45f021d46e08d622cbf3871b6f331410b739516c8d4a91887e001` |
 | VIII | `Texto colado(1).txt` | 1438 | `7ae965fe6a8d01a739da273358bc091a0d9c7654dac29d7e3356c4342ec3fa25` |
 
+
+Preservação verificável dos originais e da concatenação literal em [DOC-002](preservation/doc002/README.md).
 ---
 
 <a id="anexo-d"></a>
