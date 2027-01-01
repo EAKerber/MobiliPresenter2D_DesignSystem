@@ -1,24 +1,12 @@
 {
   "schemaVersion": "BranchHygieneBatch 0.1",
   "repository": "EAKerber/MobiliPresenter2D_DesignSystem",
-  "wave": "DS-POSTMERGE-STARTUP-RECOVERY-20261206",
-  "purpose": "Recover two exact squash-preserved heads whose automatic cleanup never started. Fresh audit, authorization, lease and readback required; no replay of old manifests.",
+  "wave": "DS-ANCESTOR-RETIRE-20270101",
+  "purpose": "Retire the exact historical branch already reachable from main after runtime verification.",
   "branches": [
     {
-      "branch": "codex/css01-config-uncertainty-20261203",
-      "sha": "8f10526be4204f19b65be5ead253cf22a3479677",
-      "squashMerge": {
-        "pullRequest": 149,
-        "mergeCommit": "e4b34dfcb2ce823a4981d3870a021d19ee9009ac"
-      }
-    },
-    {
-      "branch": "proposal/execution-protocol-20261203",
-      "sha": "0a75c053532671305ba7b207f69de3f8e298d3e1",
-      "squashMerge": {
-        "pullRequest": 150,
-        "mergeCommit": "5e884b32dc059356c9daa30a373c419539e9af5d"
-      }
+      "branch": "hygiene/recover-blocked-postmerge-20261206",
+      "sha": "1eccbb98bdfdc3a5ecfa0bccf842cfa810051988"
     }
   ]
 }
