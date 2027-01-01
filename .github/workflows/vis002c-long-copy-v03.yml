@@ -10,6 +10,8 @@ on:
       - dist/vis002c-long-copy-light-v0.3.0.css
       - dist/vis002c-long-copy-light-v0.3.0.manifest.json
       - scripts/verify-vis002c-long-copy-v03.mjs
+      - scripts/verify-contextual-contrast.mjs
+      - tests/verify-contextual-contrast.test.mjs
       - .github/workflows/vis002c-long-copy-v03.yml
 permissions:
   contents: read
@@ -26,3 +28,4 @@ jobs:
         run: |
           node --check scripts/verify-vis002c-long-copy-v03.mjs
           node scripts/verify-vis002c-long-copy-v03.mjs
+          node --test tests/verify-contextual-contrast.test.mjs

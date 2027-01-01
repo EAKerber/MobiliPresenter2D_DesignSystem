@@ -2,18 +2,10 @@
 import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
 import {readFile} from "node:fs/promises";
+import { verifyRecordedContrast } from "./verify-contextual-contrast.mjs";
 
 const read=path=>readFile(new URL("../"+path,import.meta.url),"utf8");
 const blob=text=>createHash("sha1").update("blob "+Buffer.byteLength(text,"utf8")+"\0").update(text,"utf8").digest("hex");
-const luminance=hex=>{
-  const rgb=hex.slice(1).match(/.{2}/g).map(x=>parseInt(x,16)/255);
-  const f=x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4;
-  return .2126*f(rgb[0])+.7152*f(rgb[1])+.0722*f(rgb[2]);
-};
-const contrast=(a,b)=>{
-  const x=luminance(a),y=luminance(b);
-  return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);
-};
 const decisionsText=await read("decisions.json");
 const mapping=JSON.parse(await read("docs/VIS002C_CONTEXTUAL_MAPPING_V0_3_0.json"));
 const manifest=JSON.parse(await read("dist/vis002c-long-copy-light-v0.3.0.manifest.json"));
@@ -69,7 +61,8 @@ const expected=[
   {route:"/how-it-works/",selector:".launch-card .launch-copy > p",background:"#F0EDE8"}
 ];
 assert.deepEqual(mapping.contexts.map(({route,selector,background})=>({route,selector,background})),expected);
-for(const c of mapping.contexts)assert.ok(contrast("#292723",c.background)>=4.5,"Contrast below threshold: "+c.selector);
+for(const c of mapping.contexts)verifyRecordedContrast(c,mapping.constraints.normalTextMinContrast);
+assert.equal(mapping.constraints.normalTextMinContrast,4.5);
 for(const c of mapping.contexts)assert.equal(c.foreground,"#292723");
 assert.equal(manifest.version,"0.3.0");
 assert.equal(manifest.status,"SCOPED_CANDIDATE_USER_AUTHORIZED");
