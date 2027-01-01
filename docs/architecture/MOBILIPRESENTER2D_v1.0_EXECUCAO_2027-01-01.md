@@ -29,3 +29,13 @@ Na consulta das 16h21 UTC o painel mostrava 1 de 300 minutos e nenhum build simu
 Os 31 workflows passaram no SHA da PR #1700. A seleção pública e o Viewer foram conferidos na prévia exata. O squash integrou o lote a `development` em `53bbc45d62d9a8aaa6c5341cb35c23a5af896e2e`. A árvore integrada é idêntica à árvore verificada. O título do squash contém `[skip netlify]` para evitar um build de branch redundante. A branch temporária foi removida após verificar proteção, ausência de PR aberta e igualdade da árvore. O registro não afirma publicação em produção.
 
 A promoção seletiva para `main` apresentou 19 conflitos na simulação local. A diferença inclui rotas, fontes de páginas e gates históricos. A preparação deve reconciliar esses pontos e preservar as alterações próprias de `main`. A publicação de novas fronteiras de acesso e comerciais requer revisão específica de risco.
+
+## Reconciliação incremental — 2027-01-01
+
+O Produto está em `development@35ac6699402cca93690e05d80f032ca6e220c58f` e `main@3f79d4ffa7a85231f865fdaf3c0dc3678d82af7f`. O registro do Produto detalha os 79 IDs e suas limitações. A simulação histórica de 19 conflitos acima descreve uma base anterior. A promoção atual exige revisão do diff efetivo.
+
+A decisão de produto permite endereço completo após aprovação explícita de divulgação. A divulgação pública termina ao encerrar a campanha, considerando alterações de vigência. A vigência dos preços posteriores permanece independente. A autorização é específica à campanha e coleção/revisão. A projeção de preços exige aprovação adicional.
+
+A PR #1717 foi integrada em `development` com a matriz de capacidades de cena, paginação de acessos e contrato de consulta comercial autorizada. Os checks dessa PR passaram. A candidata #1703 para `main` permanece em revisão, com limites de validação autenticada registrados no Produto. Os testes locais e os checks de prévia não comprovam a validação autenticada de produção.
+
+Esta atualização registra a execução observada e não altera runtime, tokens ou permissões. Reconsultar refs e publicação antes de nova promoção.
