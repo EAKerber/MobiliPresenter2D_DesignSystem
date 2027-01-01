@@ -575,3 +575,7 @@ As escolhas de produto da seção 8 continuam abertas. Resolver cada uma antes d
 ### 22.4 Estado da verificação
 
 A revisão documental utiliza os SHAs registrados e os inventários de workflows vinculados. Os 76 workflows do Produto e os oito do Design System foram examinados estaticamente. A revisão não executou suítes, alterou repositórios ou acionou deploys. A cobertura efetiva das proteções, os resultados atuais dos checks exigidos e os minutos disponíveis ainda precisam de evidência própria. Atualizar esses dados ao iniciar cada lote relevante.
+
+### Registro de integração no Design System
+
+O plano foi incorporado pelo PR #158. O PR #159 executou a revisão e retirada do branch histórico por lote com SHA fixado. O branch operacional foi preservado pelo executor do lote para evitar concorrência com a limpeza automática. A retirada desse branch segue a revisão de integração normal e a verificação de preservação do histórico.
