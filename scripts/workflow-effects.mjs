@@ -40,6 +40,26 @@ function enclosingConditions(source, lineNumber) {
   return { job, conditions: [jobIf, ...stepConditions].filter(Boolean) };
 }
 
+// A substring in a negation or disjunction cannot establish that the guard
+// is necessary. Recognize only a complete positive conjunct.
+function requiresGuard(condition, guard) {
+  const expression = condition.trim().replace(/^\$\{\{\s*|\s*\}\}$/g, "").trim();
+  const terms = [];
+  let start = 0, quoted = false;
+  for (let i = 0; i < expression.length; i++) {
+    if (expression[i] === "'") {
+      if (quoted && expression[i + 1] === "'") { i++; continue; }
+      quoted = !quoted;
+    } else if (!quoted && expression.slice(i, i + 2) === "||") return false;
+    else if (!quoted && expression.slice(i, i + 2) === "&&") {
+      terms.push(expression.slice(start, i)); start = i + 2; i++;
+    }
+  }
+  if (quoted) return false;
+  terms.push(expression.slice(start));
+  return terms.some(term => term.trim() === guard);
+}
+
 export function reviewEffects(path, source) {
   const inventory = inspectWorkflow(path, source);
   const effects = [];
@@ -54,7 +74,7 @@ export function reviewEffects(path, source) {
       if (!invocation.test(step.value)) continue;
       const scope = enclosingConditions(source, step.line);
       effects.push({ kind: rule.effect, line: step.line, evidence: rule.command, job: scope.job,
-        guardDeclared: scope.conditions.some(condition => condition.includes(rule.guard)), guard: rule.guard });
+        guardDeclared: scope.conditions.some(condition => requiresGuard(condition, rule.guard)), guard: rule.guard });
     }
   }
   const writeCapable = inventory.writeDeclarations.length > 0 || /^permissions:\s*write-all\s*$/m.test(source);
