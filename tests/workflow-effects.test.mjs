@@ -56,3 +56,15 @@ test("guards in other jobs or steps do not protect a mutation", () => {
   const guarded = reviewEffects("test.yml", source.replace("      - run: python", "      - if: github.event_name == 'push'\n        run: python"));
   assert.equal(guarded.effects[0].guardDeclared, true);
 });
+
+test("a negated, quoted or optional guard does not protect a mutation", () => {
+  const source = "on: push\njobs:\n  apply:\n    if: CONDITION\n    steps:\n      - run: python tools/ds_terminal_operational.py\n";
+  const guard = "github.event_name == 'push'";
+  for (const condition of ["!(" + guard + ")", guard + " || true", "'ignored " + guard + "'",
+    "'ignored && " + guard + " && ignored'"]) {
+    assert.equal(reviewEffects("test.yml", source.replace("CONDITION", condition)).effects[0].guardDeclared, false);
+  }
+  for (const condition of [guard, "${{ " + guard + " && github.ref == 'refs/heads/main' }}"]) {
+    assert.equal(reviewEffects("test.yml", source.replace("CONDITION", condition)).effects[0].guardDeclared, true);
+  }
+});
