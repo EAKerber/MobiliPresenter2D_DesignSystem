@@ -5,12 +5,16 @@ on:
       - '.github/workflows/**'
       - 'scripts/inventory-workflows.mjs'
       - 'tests/inventory-workflows.test.mjs'
+      - 'scripts/workflow-effects.mjs'
+      - 'tests/workflow-effects.test.mjs'
   push:
     branches: [main]
     paths:
       - '.github/workflows/**'
       - 'scripts/inventory-workflows.mjs'
       - 'tests/inventory-workflows.test.mjs'
+      - 'scripts/workflow-effects.mjs'
+      - 'tests/workflow-effects.test.mjs'
 permissions:
   contents: read
 jobs:
@@ -22,5 +26,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/inventory-workflows.test.mjs
+      - run: node --test tests/inventory-workflows.test.mjs tests/workflow-effects.test.mjs
+      - run: node scripts/workflow-effects.mjs > /dev/null
       - run: node scripts/inventory-workflows.mjs > /dev/null

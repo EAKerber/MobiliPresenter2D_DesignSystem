@@ -1,3 +1,17 @@
+# Current operational entry point — Plano Diretor 1.0
+
+The authoritative plan is [Plano Diretor 1.0](architecture/MOBILIPRESENTER2D_PLANO_DIRETOR_v1.0.md). Resolve the current Product and Design System refs before acting. The Product v1.0 execution register records evidence by environment; a local test or a historical merge alone does not establish hosted acceptance.
+
+The [v0.9 plan](architecture/MOBILIPRESENTER2D_PLANO_DIRETOR_CONSOLIDADO_v0.9.md) and [commercial amendment](architecture/MOBILIPRESENTER2D_EMENDA_v0.9_MODELO_COMERCIAL_2026-12-27.md) remain historical sources. Preserve their individual evidence and applicability. New scope is recorded as an amendment to 1.0.
+
+Product development is the integration buffer and main is the stable publication line. Review coherent changes and effects before promotion. Design System main remains authoritative; do not create development automatically. Verify effective protections and required checks instead of assuming them.
+
+Before hosted work, consult the team's current build-minute meter and concurrent builds. The operational ceiling is 300 minutes per billing period. If measurement is unavailable, continue locally and defer optional builds. Record the observed duration and readback after a necessary build.
+
+The [workflow inventory](../scripts/inventory-workflows.mjs) records declarations. Its output does not prove runtime permissions or effects. Review write-capable jobs, conditions, scripts and exact run evidence separately. Cleanup requires a pinned, verified preservation plan.
+
+## Historical handover — v0.9
+
 # Current operational entry point — v0.9 plan execution
 
 This entry point is durable guidance, **not a live inventory**. Resolve moving references before dependent actions. Historical handovers are evidence of earlier observations, not current instructions or mutation grants.
